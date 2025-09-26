@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <style>
+      body {
+        background-color: #fff;
+      }
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      ul {
+        list-style: none;
+      }
+      li {
+        width: 100%;
+        border-top: 1px solid #666;
+        border-bottom: 1px solid #666;
+      }
+      /* li:nth-child(2),
+      li:nth-child(3) {
+        margin-top: -1px;
+      } */
+
+      /*li의 첫번째 자리를 제외한 나머지 li를 가리킴*/
+      li:not(:nth-child(1)) {
+        margin-top: -1px;
+      }
+
+      .title {
+        padding: 5px 0px;
+        background-color: rgba(0, 0, 0, 0.3);
+        padding-left: 20px;
+      }
+      .txt {
+        width: 90%;
+        margin: 10px auto 30px;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li>
+        <div class="title">title01</div>
+        <div class="txt">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda
+          neque cum at voluptate voluptatem inventore nesciunt sapiente ut,
+          sequi voluptatibus dignissimos eaque doloremque eveniet suscipit,
+          dolorum numquam magnam dicta quae?
+        </div>
+      </li>
+      <li>
+        <div class="title">title02</div>
+        <div class="txt">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda
+          neque cum at voluptate voluptatem inventore nesciunt sapiente ut,
+          sequi voluptatibus dignissimos eaque doloremque eveniet suscipit,
+          dolorum numquam magnam dicta quae?
+        </div>
+      </li>
+      <li>
+        <div class="title">title03</div>
+        <div class="txt">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda
+          neque cum at voluptate voluptatem inventore nesciunt sapiente ut,
+          sequi voluptatibus dignissimos eaque doloremque eveniet suscipit,
+          dolorum numquam magnam dicta quae?
+        </div>
+      </li>
+    </ul>
+
+    <script>
+      //   $("li").on("click", function () {
+      //     $("li .txt").slideUp();
+      //     $(this).children(".txt").stop().slideToggle();
+      //   });
+
+      $("li").on("click", function () {
+        let isOn = $(this).hasClass("on"); //on이 있으면 true, on이 없으면 false
+
+        if (isOn == true) {
+          //  isOn이 true이면
+          $(this).removeClass("on"); //
+          $(this).children(".txt").slideUp();
+        } else {
+          $("li").removeClass("on");
+          $(this).addClass("on");
+          $("li .txt").slideUp();
+          $(this).children(".txt").slideDown();
+        }
+      });
+    </script>
+  </body>
+</html>

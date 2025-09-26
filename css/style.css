@@ -1,0 +1,144 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+ul {
+  list-style: none;
+}
+
+.scroll-hidden {
+  /* 스크롤 기능 활성화 */
+  overflow-y: auto;
+
+  /* Firefox */
+  scrollbar-width: none;
+
+  /* IE/구형 Edge */
+  -ms-overflow-style: none;
+
+  /* 필요한 경우 높이 지정 (스크롤이 발생할 경계를 설정) */
+  height: 100vh;
+}
+
+/* WebKit 기반 브라우저 */
+.scroll-hidden::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.wrap {
+  /* width: 100%; */
+  /* height: 100vh; */
+  background-image: url(../img/bg1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+}
+
+/* header  */
+header ul {
+  display: flex;
+  color: #fafafa;
+  padding: 50px 115px;
+  gap: 1.2rem;
+  font-size: 2rem;
+}
+header li {
+  cursor: pointer;
+}
+
+/* title  */
+.title h1 {
+  margin-left: 100px;
+  /* margin-top: 100px; */
+}
+
+/* content  */
+.content {
+  width: 100%;
+  height: 100%;
+}
+.board {
+  background-color: rgba(255, 255, 255, 0.3);
+  margin-top: 100px;
+  backdrop-filter: blur(3px);
+  margin-bottom: 50px;
+}
+
+/* txt1  */
+.txt1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 200px;
+  color: #fafafa;
+  text-shadow: 1px 2px 3px #333;
+  width: 100%;
+  /* height: 50px; */
+  border-top: 1px solid #fafafa;
+  border-bottom: 1px solid #fafafa;
+  box-sizing: border-box;
+}
+.txt1 h3 {
+  cursor: pointer;
+  font-family: "Goldman", sans-serif;
+  font-weight: 400;
+  font-size: 1.3rem;
+}
+.txt1 img {
+  cursor: pointer;
+  width: 50px;
+  filter: invert(100%) sepia(100%) saturate(1%) hue-rotate(161deg)
+    brightness(104%) contrast(101%) drop-shadow(1px 2px 3px #000);
+}
+
+/* txt2  */
+.box2 {
+  display: none;
+  width: 100%;
+  height: 100%;
+}
+.txt2 {
+  display: flex;
+  gap: 30px;
+  justify-content: left;
+  padding-left: 200px;
+  /* width: 100%; */
+  /* height: 100%; */
+  color: #666;
+  margin: 20px auto;
+  font-family: "Goldman", sans-serif;
+  font-weight: 400;
+}
+
+.box2.on {
+  display: block;
+}
+.txt2 img {
+  width: 400px;
+  height: 200px;
+  object-fit: cover;
+}
+.txt2 h4 {
+  font-size: 1.5rem;
+}
+.txt2 p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* .copyright */
+.copyright {
+  color: #fafafa;
+  font-family: "Goldman", sans-serif;
+  font-weight: 400;
+  text-align: right;
+  /* position: absolute;
+  right: 20px;
+  bottom: 20px; */
+  text-shadow: 1px 2px 3px #333;
+  padding-top: 150px;
+  padding-right: 50px;
+  padding-bottom: 25px;
+}
